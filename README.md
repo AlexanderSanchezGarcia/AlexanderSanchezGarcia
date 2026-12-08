@@ -1,12 +1,13 @@
 ![Header](github-header-image.png)
 
-# Hi there, I'm Alexander 👋 | Data Scientist & Quantum Computing Enthusiast
+# Hi there, I'm Alexander 👋 | Data Science · Quantum Machine Learning
 
-🔭 I'm a Data Science student at the Superior School of Computer Science (**ESCOM – IPN**), Mexico City, with a solid background in computer science and a deep love for **algorithms, quantum machine learning, and data science**. My main focus is **quantum computing**, where I bridge classical ML and quantum methods to tackle real-world problems.
+🔭 I'm a final-semester Data Science student at the Superior School of Computer Science (**ESCOM – IPN**), Mexico City, with a solid background in computer science and a deep love for **algorithms, quantum machine learning, and data science**. My main focus is **quantum computing**, where I bridge classical ML and quantum methods to tackle real-world problems.
 
-- 🧪 **Currently working on** my undergraduate thesis (*Trabajo Terminal*): a **quantum-classical hybrid pipeline for breast cancer prediagnosis**, using QML, Qiskit, and PyTorch — with quantum-kernel evaluation metrics (KTA, Geometric Difference).
+- 🎓 **Thesis defended** (Nov 2026, grade 10/10): a feasibility study of **quantum embeddings and quantum kernels** for breast cancer pre-diagnosis on real mammograms (CBIS-DDSM), with Qiskit and PyTorch → [Breast_Cancer_QML](https://github.com/AlexanderSanchezGarcia/Breast_Cancer_QML)
+- ⚙️ **Built from scratch in C:** a state-vector quantum simulator and a hybrid variational quantum classifier, with no third-party libraries (QVKE).
 - 🌱 **Learning & exploring** quantum embeddings, kernel methods, and scalable ML pipelines.
-- 🎯 **Goal:** pursue quantum computing research through a European master's program, followed by a PhD.
+- 🎯 **Looking for:** quantum software, QML, and data science roles and internships (Mexico, Spain/EU, or remote).
 - 🤝 **Open to** collaborations in QML, data science, and research-oriented projects.
 - ⚡ **Fun facts:** I'm into cosmology & astronomy
 
@@ -16,6 +17,7 @@
 
 ### 💻 Programming Languages
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
@@ -40,7 +42,6 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-7DB0BC?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
 ### 🛠️ Tools
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
@@ -54,31 +55,19 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| **⚛️ Quantum-Classical Hybrid Pipeline (Thesis)** | Breast cancer prediagnosis combining quantum machine learning with classical deep learning. Includes quantum embedding evaluation via KTA and Geometric Difference metrics. | `Qiskit` · `PyTorch` · `QML` |
-| **🎉 Qiskit Fall Fest 2025** | Organized IPN's edition of the global Qiskit Fall Fest — talks, workshops, and a hackathon introducing students to quantum computing. | `Qiskit` · `Community` |
+| **⚛️ [Quantum Embeddings for Breast Cancer Pre-diagnosis (Thesis)](https://github.com/AlexanderSanchezGarcia/Breast_Cancer_QML)** | Feasibility study on CBIS-DDSM mammograms: radiomic features → quantum embeddings and fidelity kernels → classical MLP. Separability measured with KTA, geometric difference, Davies-Bouldin and Fisher; simulator limits (shots, kernel concentration, qubit ceiling) documented. | `Qiskit` · `PyTorch` · `PyRadiomics` |
+| **🧮 QVKE: Quantum Variational Knowledge Engine** | State-vector simulator and hybrid variational classifier written from scratch in C, trained with a swarm optimizer instead of parameter-shift. Case study: WDBC breast cancer data. *(Code coming soon.)* | `C` · `QML` |
+| **🎉 Qiskit Fall Fest 2025** | Lead organizer and speaker of IPN's edition of the global Qiskit Fall Fest — talks, workshops, and a hackathon introducing students to quantum computing. | `Qiskit` · `Community` |
 | **🚇 Big Data with PySpark** | Distributed processing practices on real datasets (Metro CDMX, Adult Income) exploring scalable data pipelines. | `PySpark` · `Big Data` |
 
 ---
 
 ## 🏛️ Leadership & Experience
 
-- 🧑‍🏫 **Co-lead** of the **Tukey Data Science Club** at IPN.
-- ⚛️ **Organizer** of **Qiskit Fall Fest 2025**.
-- 💼 **Global Technical Sales Intern @ IBM México** (Future Club program).
+- 🧑‍🏫 **Core member** and *Intro to Data Science* instructor, **Tukey Data Science Club** at IPN.
+- ⚛️ **Lead organizer and speaker**, **Qiskit Fall Fest 2025** (IBM Quantum & IPN).
+- 💼 **Former Global Technical Sales Intern @ IBM México** (Future Club program, 2025–2026).
 - 📈 **Former Data Intern @ Polipay** — ETL pipelines and Power BI dashboards.
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=alexandersanchezgarcia&show_icons=true&hide_border=true&count_private=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexandersanchezgarcia&hide_border=true&layout=compact" height="165" />
-</div>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com/?user=alexandersanchezgarcia&hide_border=true" height="165" />
-</div>
 
 ---
 
